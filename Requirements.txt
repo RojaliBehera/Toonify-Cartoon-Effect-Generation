@@ -1,0 +1,21 @@
+
+# --- Web Frameworks ---
+flask==2.3.3
+streamlit==1.28.1
+Flask-CORS==4.0.0  # Added: For Streamlit requests
+
+# --- Database ---
+psycopg2-binary==2.9.7
+
+# --- Authentication & Security ---
+flask-bcrypt==1.0.1
+flask-jwt-extended==4.5.3
+
+# --- HTTP Requests ---
+requests==2.31.0
+
+# --- Image Processing ---
+opencv-python==4.8.1.78  # Added: For processing.py (cartoonify, etc.)
+
+# --- Utilities ---
+python-dotenv==1.0.0  
